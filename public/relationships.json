@@ -1,0 +1,26 @@
+[
+  {
+    "data": {
+      "source": "john-doe",
+      "target": "jane-doe",
+      "type": "main",
+      "mutual": "true"
+    }
+  },
+  {
+    "data": {
+      "source": "jane-doe",
+      "target": "alex-smith",
+      "type": "past",
+      "mutual": "true"
+    }
+  },
+  {
+    "data": {
+      "source": "john-doe",
+      "target": "alex-smith",
+      "type": "past",
+      "mutual": "false"
+    }
+  }
+]

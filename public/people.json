@@ -1,0 +1,23 @@
+[
+  {
+    "data": {
+      "id": "john-doe",
+      "label": "John Doe",
+      "type": "main"
+    }
+  },
+  {
+    "data": {
+      "id": "jane-doe",
+      "label": "Jane Doe",
+      "type": "main"
+    }
+  },
+  {
+    "data": {
+      "id": "alex-smith",
+      "label": "Alex Smith",
+      "type": "past"
+    }
+  }
+]
